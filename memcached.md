@@ -1,0 +1,1 @@
+First step, you have to use it: https://github.com/memcached/memcached/wiki/Install 
